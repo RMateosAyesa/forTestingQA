@@ -1,0 +1,6 @@
+projectKey=8015734f-e22e-46de-945e-a01e138c800d
+serverUrl=https://sonarqube.devaid.eu
+serverVersion=10.2.1.78527
+dashboardUrl=https://sonarqube.devaid.eu/dashboard?id=8015734f-e22e-46de-945e-a01e138c800d
+ceTaskId=AZ4dWHU08L3FHL4zy55S
+ceTaskUrl=https://sonarqube.devaid.eu/api/ce/task?id=AZ4dWHU08L3FHL4zy55S
