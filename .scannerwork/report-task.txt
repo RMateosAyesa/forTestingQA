@@ -1,0 +1,6 @@
+projectKey=c61360b2-79bf-4ffe-ab26-a10b49247a46
+serverUrl=https://sonarqube.devaid.eu
+serverVersion=10.2.1.78527
+dashboardUrl=https://sonarqube.devaid.eu/dashboard?id=c61360b2-79bf-4ffe-ab26-a10b49247a46
+ceTaskId=AZ5Gut-D8L3FHL4zy57M
+ceTaskUrl=https://sonarqube.devaid.eu/api/ce/task?id=AZ5Gut-D8L3FHL4zy57M
