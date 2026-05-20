@@ -1,0 +1,6 @@
+projectKey=8881097a-7303-4721-90c3-bc5827330971
+serverUrl=https://sonarqube.devaid.eu
+serverVersion=10.2.1.78527
+dashboardUrl=https://sonarqube.devaid.eu/dashboard?id=8881097a-7303-4721-90c3-bc5827330971
+ceTaskId=AZ5Gqu8P8L3FHL4zy57B
+ceTaskUrl=https://sonarqube.devaid.eu/api/ce/task?id=AZ5Gqu8P8L3FHL4zy57B
